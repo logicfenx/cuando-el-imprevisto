@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/cuando-el-imprevisto",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a cuando-el-imprevisto",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/cuando-el-imprevisto.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://isproto.com/imprevisto-no-espera-prestamos-en-linea/"
+    },
+    "homepage": "https://isproto.com/imprevisto-no-espera-prestamos-en-linea/"
+}
